@@ -1,0 +1,17 @@
+{
+  "type": "micro",
+  "wake_word": "Ok Bob (nouveau)",
+  "author": "labo mots-eveil 20261104-1413 (voix Google fr-CA + vraies prises de la maison)",
+  "model": "ok_bob_neuf.tflite",
+  "trained_languages": [
+    "fr"
+  ],
+  "version": 2,
+  "micro": {
+    "probability_cutoff": 0.998,
+    "feature_step_size": 10,
+    "sliding_window_size": 5,
+    "tensor_arena_size": 40000,
+    "minimum_esphome_version": "2024.7.0"
+  }
+}
